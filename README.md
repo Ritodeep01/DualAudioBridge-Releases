@@ -1,17 +1,18 @@
-# Dual Audio Bridge — Official Releases (v2.0.0)
+# Dual Audio Bridge — Official Releases (v2.1.0)
 
 This repository hosts official compiled binaries and release metadata for **Dual Audio Bridge**.
 
 ## Downloads
 
 - **Windows Studio Console Installer (Windows 10/11 x64):**
-  [DualAudioBridge_Setup.exe](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.0.0/DualAudioBridge_Setup.exe)
-  - SHA-256: `AFF3374292FEB59C8815D8B328026194C6679D5749A54B111A1CD0450028E9DF`
+  [DualAudioBridge_Setup.exe](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.1.0/DualAudioBridge_Setup.exe)
+  - SHA-256: `0673B1D470ADCB4F804F335EFC41C4609E7B9259AD67FE0EDBFDDFEA90EB1B11`
 - **Android Companion APK (Android 10+ / API 29+):**
-  [DualAudioBridge-Android.apk](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.0.0/DualAudioBridge-Android.apk)
-  - SHA-256: `5306439CA0405111D8CD26DCFA940A298C4D29A54CED7D42887EF9ED39BD8DA7`
+  [DualAudioBridge-Android.apk](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.1.0/DualAudioBridge-Android.apk)
+  - SHA-256: `2D113FB6B12463CFE48FFCA22C4903D40BFB3882DF743642EEA5F8786B8F78FD`
 
-## Release Highlights (v2.0.0)
+## Release Highlights (v2.1.0)
+- **Zero-Popup Tutorial & Guide Menu** built into the Windows Desktop Console, Android Companion App, and official website
 
 - Real-time 48 kHz stereo PCM audio mixing over local Wi-Fi with AES-256-GCM encryption and certificate-pinned TLS QR pairing.
 - **PC Hub**, **Phone Hub**, **Full-Duplex**, and direct **Phone-to-Phone Host / Sender** operating modes.
