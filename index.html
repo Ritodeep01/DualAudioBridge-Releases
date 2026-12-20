@@ -3,29 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dual Audio Bridge v2.0.0 — Official Releases</title>
+  <title>Dual Audio Bridge v2.0.0 — Official Releases &amp; Guide</title>
   <style>
     :root {
       --bg: #0b1020;
       --card: #131b2e;
+      --well: #0e1526;
       --border: #23304d;
       --text: #f1f5f9;
       --muted: #94a3b8;
       --indigo: #6366f1;
       --cyan: #06b6d4;
       --emerald: #10b981;
+      --pink: #ec4899;
+      --amber: #f59e0b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: radial-gradient(circle at top, #17213a 0%, var(--bg) 65%);
       color: var(--text);
       min-height: 100vh;
       line-height: 1.6;
-      padding: 40px 20px;
+      padding: 0 20px 44px;
     }
-    .container { max-width: 860px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 36px; }
+    .topnav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      max-width: 900px;
+      margin: 0 auto 28px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(11, 16, 32, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 16px 16px;
+    }
+    .brand { font-weight: 800; font-size: 1rem; letter-spacing: -0.01em; color: var(--text); text-decoration: none; }
+    .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 10px;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(99, 102, 241, 0.18);
+      color: var(--text);
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 34px; }
     .badge {
       display: inline-block;
       padding: 5px 12px;
@@ -38,7 +74,7 @@
       margin-bottom: 14px;
     }
     h1 { font-size: 2.35rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
-    .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 640px; margin: 0 auto; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 660px; margin: 0 auto; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -77,7 +113,81 @@
       margin-top: auto;
     }
     .btn-win { background: linear-gradient(135deg, var(--indigo), var(--cyan)); }
-    .btn-and { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
+    .btn-and { background: linear-gradient(135deg, var(--pink), #8b5cf6); }
+    .tutorial-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    .tutorial-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .tutorial-head h2 { font-size: 1.3rem; }
+    .tutorial-sub { color: var(--muted); font-size: 0.92rem; }
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--well);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 6px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      background: var(--indigo);
+      color: #ffffff;
+    }
+    .tab-panel { display: none; animation: fadeSlide 0.2s ease; }
+    .tab-panel.active { display: grid; gap: 12px; }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .step-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--well);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .step-num {
+      flex: 0 0 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+      background: rgba(99, 102, 241, 0.18);
+      color: #a5b4fc;
+      border: 1px solid rgba(99, 102, 241, 0.35);
+    }
+    .step-item h4 { font-size: 0.98rem; margin-bottom: 3px; }
+    .step-item p { color: var(--muted); font-size: 0.9rem; }
     .features {
       background: var(--card);
       border: 1px solid var(--border);
@@ -92,7 +202,16 @@
   </style>
 </head>
 <body>
-  <div class="container">
+  <nav class="topnav" aria-label="Primary navigation">
+    <a class="brand" href="#top">Dual Audio Bridge</a>
+    <div class="nav-links">
+      <a href="#downloads">Downloads</a>
+      <a href="#tutorial" class="active">Tutorial &amp; Guide</a>
+      <a href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.0.0">Releases</a>
+    </div>
+  </nav>
+
+  <div id="top" class="container">
     <header>
       <div class="badge">Release v2.0.0 • 48 kHz Encrypted LAN Audio</div>
       <h1>Dual Audio Bridge</h1>
@@ -101,7 +220,7 @@
       </p>
     </header>
 
-    <section class="grid">
+    <section id="downloads" class="grid">
       <article class="card">
         <h2>Windows Studio Console</h2>
         <p class="meta">Windows 10 / 11 (x64) • Self-contained installer (~54.7 MB)</p>
@@ -119,6 +238,118 @@
           Download DualAudioBridge-Android.apk
         </a>
       </article>
+    </section>
+
+    <section id="tutorial" class="tutorial-section" aria-label="Interactive Tutorial">
+      <div class="tutorial-head">
+        <div>
+          <h2>Tutorial &amp; Setup Guide</h2>
+          <p class="tutorial-sub">Switch sections smoothly below—no popups, always ready when you need a quick setup reference.</p>
+        </div>
+      </div>
+
+      <div class="tab-bar" role="tablist" aria-label="Tutorial topics">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="pc-phone" onclick="switchGuideTab('pc-phone', this)">PC + Phone Setup</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="phone-phone" onclick="switchGuideTab('phone-phone', this)">Phone ↔ Phone Mode</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="calibration" onclick="switchGuideTab('calibration', this)">Calibration &amp; Audio Modes</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="troubleshooting" onclick="switchGuideTab('troubleshooting', this)">Troubleshooting</button>
+      </div>
+
+      <div id="panel-pc-phone" class="tab-panel active" role="tabpanel">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div>
+            <h4>Install Windows Studio Console &amp; Allow Firewall</h4>
+            <p>Run <strong>DualAudioBridge_Setup.exe</strong> on Windows 10/11 and allow local Private-network firewall access for UDP port <strong>49160</strong> and TCP/TLS port <strong>49161</strong>.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div>
+            <h4>Install Android APK &amp; Grant Runtime Permissions</h4>
+            <p>Install <strong>DualAudioBridge-Android.apk</strong> and grant Audio Recording, Camera (for QR scan), Local Network Access (Android 17+), and Notifications.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div>
+            <h4>Scan QR Code &amp; Stream Together</h4>
+            <p>Open <strong>Discovery &amp; Pairing</strong> on Windows, tap <strong>Scan QR</strong> in Android's <strong>Pair with PC</strong> role, choose your active mode, and tap <strong>Start Audio</strong>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-phone-phone" class="tab-panel" role="tabpanel">
+        <div class="step-item">
+          <div class="step-num">A</div>
+          <div>
+            <h4>Phone A (With Headphones) → Select “Host Phone”</h4>
+            <p>Connect your Bluetooth or wired headphones to Phone A and select <strong>Host Phone</strong> under Bridge Role. Phone A displays a scannable QR code and mixes incoming audio focus-free alongside your own YouTube or music.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">B</div>
+          <div>
+            <h4>Phone B (Sender) → Select “Join Phone” &amp; Scan Host QR</h4>
+            <p>On Phone B, switch Bridge Role to <strong>Join Phone</strong>, scan Phone A’s QR code, and tap <strong>Share Audio</strong> to capture and stream 48 kHz stereo audio over encrypted LAN.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">🔇</div>
+          <div>
+            <h4>Automatic Sender Speaker Silence &amp; Restore</h4>
+            <p><strong>Silence This Phone's Speakers</strong> is enabled by default on Phone B: it saves your current media volume on connect, mutes Phone B's local speakers while connected, and restores your exact volume automatically on disconnect or stop.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-calibration" class="tab-panel" role="tabpanel">
+        <div class="step-item">
+          <div class="step-num">PC</div>
+          <div>
+            <h4>PC HUB • Headphones on Windows</h4>
+            <p>Captures allowed Android media and mixes it with Windows audio into your PC headphones with independent gain, balance, and mute controls.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">PH</div>
+          <div>
+            <h4>PHONE HUB • Headphones on Android</h4>
+            <p>Streams Windows WASAPI loopback audio into your Android headphones so you can listen to PC audio while phone apps and calls keep working.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">DX</div>
+          <div>
+            <h4>FULL DUPLEX &amp; Jitter Buffer Targets (30ms–200ms)</h4>
+            <p>Use <strong>DUPLEX</strong> for concurrent two-way audio. Select <strong>30 ms</strong> for wired headphones on clean 5 GHz Wi-Fi, <strong>70 ms</strong> (default) for Bluetooth A2DP earbuds, or <strong>120 ms / 200 ms</strong> on busy 2.4 GHz networks.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-troubleshooting" class="tab-panel" role="tabpanel">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div>
+            <h4>Same Wi-Fi / Hotspot Subnet Check</h4>
+            <p>Both devices must sit on the same local subnet (5 GHz Wi-Fi or a phone mobile hotspot). Guest Wi-Fi client isolation blocks local UDP/TLS discovery.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div>
+            <h4>Windows SmartScreen &amp; Firewall</h4>
+            <p>If SmartScreen prompts on first launch, choose <strong>More info → Run anyway</strong>. Ensure Windows network profile is set to <strong>Private</strong> so UDP 49160 / TCP 49161 stay open.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div>
+            <h4>Android Battery Unrestricted &amp; OriginOS Origin Island</h4>
+            <p>Set Dual Audio Bridge battery mode to <strong>Unrestricted</strong> so background audio survives screen-off. On Vivo OriginOS, enable Live Updates / Origin Island &amp; notifications for Dual Audio Bridge.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="features">
@@ -141,5 +372,18 @@
       </p>
     </footer>
   </div>
+
+  <script>
+    function switchGuideTab(tabId, btnEl) {
+      document.querySelectorAll('.tab-btn').forEach(function (btn) {
+        var active = btn === btnEl;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      document.querySelectorAll('.tab-panel').forEach(function (panel) {
+        panel.classList.toggle('active', panel.id === 'panel-' + tabId);
+      });
+    }
+  </script>
 </body>
 </html>
