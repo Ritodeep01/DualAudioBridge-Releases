@@ -1,0 +1,30 @@
+{
+  "name": "Dual Audio Bridge",
+  "version": "2.0.0",
+  "tag": "v2.0.0",
+  "released_at": "2026-12-20",
+  "releases_url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.0.0",
+  "downloads": {
+    "windows_installer": {
+      "file": "DualAudioBridge_Setup.exe",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.0.0/DualAudioBridge_Setup.exe",
+      "size_bytes": 57400842,
+      "sha256": "AFF3374292FEB59C8815D8B328026194C6679D5749A54B111A1CD0450028E9DF",
+      "requirements": "Windows 10 / 11 (x64)"
+    },
+    "android_apk": {
+      "file": "DualAudioBridge-Android.apk",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.0.0/DualAudioBridge-Android.apk",
+      "size_bytes": 2489212,
+      "sha256": "5306439CA0405111D8CD26DCFA940A298C4D29A54CED7D42887EF9ED39BD8DA7",
+      "requirements": "Android 10+ (API 29+)"
+    }
+  },
+  "highlights": [
+    "Real-time encrypted LAN audio mixing (48 kHz stereo PCM, AES-256-GCM)",
+    "QR pairing with mDNS local discovery and automatic reconnection",
+    "PC Hub, Phone Hub, Full-Duplex, and direct Phone-to-Phone Host/Sender modes",
+    "Auto-mute sender phone speakers with volume save/restore safety",
+    "Selectable 30 ms, 70 ms, 120 ms, and 200 ms adaptive jitter buffer targets"
+  ]
+}
