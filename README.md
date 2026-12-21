@@ -1,17 +1,18 @@
-# Dual Audio Bridge — Official Releases (v2.1.0)
+# Dual Audio Bridge — Official Releases (Windows v2.2.0 / Android v2.1.0)
 
 This repository hosts official compiled binaries and release metadata for **Dual Audio Bridge**.
 
 ## Downloads
 
-- **Windows Studio Console Installer (Windows 10/11 x64):**
-  [DualAudioBridge_Setup.exe](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.1.0/DualAudioBridge_Setup.exe)
-  - SHA-256: `0673B1D470ADCB4F804F335EFC41C4609E7B9259AD67FE0EDBFDDFEA90EB1B11`
-- **Android Companion APK (Android 10+ / API 29+):**
-  [DualAudioBridge-Android.apk](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.1.0/DualAudioBridge-Android.apk)
-  - SHA-256: `2D113FB6B12463CFE48FFCA22C4903D40BFB3882DF743642EEA5F8786B8F78FD`
+- **Windows Studio Console Installer v2.2.0 (Windows 10/11 x64):**
+  [DualAudioBridge_Setup.exe](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe)
+  - SHA-256: `84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2`
+- **Android Companion APK v2.1.0 (Android 10+ / API 29+):**
+  [DualAudioBridge-Android.apk](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk)
+  - SHA-256: `278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A`
 
-## Release Highlights (v2.1.0)
+## Release Highlights (v2.2.0)
+- **Automatic Windows Playback Device Switching & Restore**: Saves your current default speaker, switches to `Steam Streaming Speakers` cleanly on launch/stream start (no admin required), and restores your original speaker automatically on close or exit.
 - **Zero-Popup Tutorial & Guide Menu** built into the Windows Desktop Console, Android Companion App, and official website
 
 - Real-time 48 kHz stereo PCM audio mixing over local Wi-Fi with AES-256-GCM encryption and certificate-pinned TLS QR pairing.

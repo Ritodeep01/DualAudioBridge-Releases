@@ -1,28 +1,50 @@
 {
   "name": "Dual Audio Bridge",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "version_code": 210,
-  "tag": "v2.1.0",
-  "released_at": "2026-12-20",
-  "releases_url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.1.0",
+  "tag": "v2.2.0",
+  "released_at": "2026-12-21",
+  "releases_url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.2.0",
+  "windows": {
+    "version": "2.2.0",
+    "file": "DualAudioBridge_Setup.exe",
+    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe",
+    "size_bytes": 57427188,
+    "sha256": "84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2",
+    "requirements": "Windows 10 / 11 (x64)",
+    "release_notes": "Automatic Windows default playback device switching to Steam Streaming Speakers on launch/stream start and crash-safe original speaker restore on close or exit."
+  },
+  "android": {
+    "version": "2.1.0",
+    "version_code": 210,
+    "file": "DualAudioBridge-Android.apk",
+    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk",
+    "size_bytes": 2521980,
+    "sha256": "278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A",
+    "requirements": "Android 10+ (API 29+)"
+  },
   "downloads": {
     "windows_installer": {
+      "version": "2.2.0",
       "file": "DualAudioBridge_Setup.exe",
-      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.1.0/DualAudioBridge_Setup.exe",
-      "size_bytes": 57413437,
-      "sha256": "0673B1D470ADCB4F804F335EFC41C4609E7B9259AD67FE0EDBFDDFEA90EB1B11",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe",
+      "size_bytes": 57427188,
+      "sha256": "84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2",
       "requirements": "Windows 10 / 11 (x64)"
     },
     "android_apk": {
+      "version": "2.1.0",
+      "version_code": 210,
       "file": "DualAudioBridge-Android.apk",
-      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.1.0/DualAudioBridge-Android.apk",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk",
       "size_bytes": 2521980,
-      "sha256": "2D113FB6B12463CFE48FFCA22C4903D40BFB3882DF743642EEA5F8786B8F78FD",
+      "sha256": "278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A",
       "requirements": "Android 10+ (API 29+)"
     }
   },
   "highlights": [
-    "Zero-popup Tutorial & Guide menu across Windows desktop, Android companion, and web",
+    "Automatic Windows default playback device switching (Steam Streaming Speakers) with crash-safe original speaker restore on close or exit",
+    "Zero-popup Tutorial & Guide menu across Windows desktop, Android companion, and web (with Phone Call notes)",
     "Real-time encrypted LAN audio mixing (48 kHz stereo PCM, AES-256-GCM)",
     "QR pairing with mDNS local discovery and automatic reconnection",
     "PC Hub, Phone Hub, Full-Duplex, and direct Phone-to-Phone Host/Sender modes",
