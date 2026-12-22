@@ -1,54 +1,56 @@
 {
   "name": "Dual Audio Bridge",
-  "version": "2.2.0",
-  "version_code": 210,
-  "tag": "v2.2.0",
-  "released_at": "2026-12-21",
-  "releases_url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.2.0",
+  "version": "2.3.0",
+  "version_code": 230,
+  "tag": "v2.3.0",
+  "released_at": "2026-12-22",
+  "releases_url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.3.0",
   "windows": {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "file": "DualAudioBridge_Setup.exe",
-    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe",
-    "size_bytes": 57427188,
-    "sha256": "84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2",
+    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge_Setup.exe",
+    "size_bytes": 77791815,
+    "sha256": "9463DB5387E5E64112B352EDCAF6DB6216F8711A354A58A1A8D59EB0309C0370",
     "requirements": "Windows 10 / 11 (x64)",
-    "release_notes": "Automatic Windows default playback device switching to Steam Streaming Speakers on launch/stream start and crash-safe original speaker restore on close or exit."
+    "release_notes": "Added Remote Internet Streaming (6-digit Room Code over encrypted WSS + Opus 48 kHz + 60-250 ms adaptive jitter) for Wi-Fi and 4G/5G cellular networks, plus automatic Windows default playback switching and crash-safe speaker restore."
   },
   "android": {
-    "version": "2.1.0",
-    "version_code": 210,
+    "version": "2.3.0",
+    "version_code": 230,
     "file": "DualAudioBridge-Android.apk",
-    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk",
-    "size_bytes": 2521980,
-    "sha256": "278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A",
-    "requirements": "Android 10+ (API 29+)"
+    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge-Android.apk",
+    "size_bytes": 2571132,
+    "sha256": "5B78CCBD2396DE87FBA781890AF78355B2D37A28E6F58509CBE051B4BF2791AB",
+    "requirements": "Android 10+ (API 29+)",
+    "release_notes": "Added Remote (Over Internet) Room Code mode supporting Jio, Airtel, Vi, BSNL 4G/5G and Wi-Fi with Opus/ADPCM compression, adaptive 60-250 ms remote jitter tuning, and network-handoff auto-reconnect."
   },
   "downloads": {
     "windows_installer": {
-      "version": "2.2.0",
+      "version": "2.3.0",
       "file": "DualAudioBridge_Setup.exe",
-      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe",
-      "size_bytes": 57427188,
-      "sha256": "84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge_Setup.exe",
+      "size_bytes": 77791815,
+      "sha256": "9463DB5387E5E64112B352EDCAF6DB6216F8711A354A58A1A8D59EB0309C0370",
       "requirements": "Windows 10 / 11 (x64)"
     },
     "android_apk": {
-      "version": "2.1.0",
-      "version_code": 210,
+      "version": "2.3.0",
+      "version_code": 230,
       "file": "DualAudioBridge-Android.apk",
-      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk",
-      "size_bytes": 2521980,
-      "sha256": "278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge-Android.apk",
+      "size_bytes": 2571132,
+      "sha256": "5B78CCBD2396DE87FBA781890AF78355B2D37A28E6F58509CBE051B4BF2791AB",
       "requirements": "Android 10+ (API 29+)"
     }
   },
   "highlights": [
+    "Remote Internet Streaming ('Room Code') across Wi-Fi and 4G/5G cellular data with Opus/ADPCM compression (~30-45 MB/hr) and 60-250 ms adaptive jitter",
     "Automatic Windows default playback device switching (Steam Streaming Speakers) with crash-safe original speaker restore on close or exit",
-    "Zero-popup Tutorial & Guide menu across Windows desktop, Android companion, and web (with Phone Call notes)",
+    "Zero-popup Tutorial & Guide menu across Windows desktop, Android companion, and web (with Remote & Phone Call notes)",
     "Real-time encrypted LAN audio mixing (48 kHz stereo PCM, AES-256-GCM)",
     "QR pairing with mDNS local discovery and automatic reconnection",
     "PC Hub, Phone Hub, Full-Duplex, and direct Phone-to-Phone Host/Sender modes",
     "Auto-mute sender phone speakers with volume save/restore safety",
-    "Selectable 30 ms, 70 ms, 120 ms, and 200 ms adaptive jitter buffer targets"
+    "Selectable 30 ms, 70 ms, 120 ms, and 200 ms adaptive jitter buffer targets for Local LAN"
   ]
 }

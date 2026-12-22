@@ -1,19 +1,20 @@
-# Dual Audio Bridge — Official Releases (Windows v2.2.0 / Android v2.1.0)
+# Dual Audio Bridge — Official Releases (v2.3.0)
 
 This repository hosts official compiled binaries and release metadata for **Dual Audio Bridge**.
 
 ## Downloads
 
-- **Windows Studio Console Installer v2.2.0 (Windows 10/11 x64):**
-  [DualAudioBridge_Setup.exe](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe)
-  - SHA-256: `84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2`
-- **Android Companion APK v2.1.0 (Android 10+ / API 29+):**
-  [DualAudioBridge-Android.apk](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk)
-  - SHA-256: `278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A`
+- **Windows Studio Console Installer v2.3.0 (Windows 10/11 x64):**
+  [DualAudioBridge_Setup.exe](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge_Setup.exe)
+  - SHA-256: `9463DB5387E5E64112B352EDCAF6DB6216F8711A354A58A1A8D59EB0309C0370`
+- **Android Companion APK v2.3.0 (Android 10+ / API 29+):**
+  [DualAudioBridge-Android.apk](https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge-Android.apk)
+  - SHA-256: `5B78CCBD2396DE87FBA781890AF78355B2D37A28E6F58509CBE051B4BF2791AB`
 
-## Release Highlights (v2.2.0)
+## Release Highlights (v2.3.0)
+- **Remote Internet Streaming ("Room Code")**: Connect Windows ↔ Android, Android ↔ Android, or PC ↔ PC over Wi-Fi or 4G/5G cellular data (Jio, Airtel, Vi, BSNL) with a 6-digit Room Code, Opus/ADPCM compression (~30–45 MB/hr), and adaptive 60–250 ms remote jitter.
 - **Automatic Windows Playback Device Switching & Restore**: Saves your current default speaker, switches to `Steam Streaming Speakers` cleanly on launch/stream start (no admin required), and restores your original speaker automatically on close or exit.
-- **Zero-Popup Tutorial & Guide Menu** built into the Windows Desktop Console, Android Companion App, and official website
+- **Zero-Popup Tutorial & Guide Menu** built into the Windows Desktop Console, Android Companion App, and official website.
 
 - Real-time 48 kHz stereo PCM audio mixing over local Wi-Fi with AES-256-GCM encryption and certificate-pinned TLS QR pairing.
 - **PC Hub**, **Phone Hub**, **Full-Duplex**, and direct **Phone-to-Phone Host / Sender** operating modes.

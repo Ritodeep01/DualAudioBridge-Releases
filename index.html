@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dual Audio Bridge v2.2.0 — Official Releases &amp; Guide</title>
+  <title>Dual Audio Bridge v2.3.0 — Official Releases &amp; Guide</title>
   <style>
     :root {
       --bg: #0b1020;
@@ -231,13 +231,13 @@
     <div class="nav-links">
       <a href="#downloads">Downloads</a>
       <a href="#tutorial" class="active">Tutorial &amp; Guide</a>
-      <a href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.2.0">Releases</a>
+      <a href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.3.0">Releases</a>
     </div>
   </nav>
 
   <div id="top" class="container">
     <header>
-      <div class="badge">Release v2.2.0 (Windows) • Android v2.1.0 • 48 kHz Encrypted LAN Audio</div>
+      <div class="badge">Release v2.3.0 • Local LAN + Remote Room (Wi-Fi &amp; 4G/5G)</div>
       <h1>Dual Audio Bridge</h1>
       <p class="subtitle">
         Stream and mix audio in real time between your Windows PC and Android phones—or directly between two Android devices—into a single pair of headphones.
@@ -246,19 +246,19 @@
 
     <section id="downloads" class="grid">
       <article class="card">
-        <h2>Windows Studio Console (v2.2.0)</h2>
-        <p class="meta">Windows 10 / 11 (x64) • Self-contained installer (~54.8 MB)</p>
-        <div class="hash">SHA-256: 84F788924CF7E38C4C57A009E52F350B21D3BC556631E95C9FD467D1B7F2ACE2</div>
-        <a class="btn btn-win" href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge_Setup.exe">
+        <h2>Windows Studio Console (v2.3.0)</h2>
+        <p class="meta">Windows 10 / 11 (x64) • Self-contained installer (~74.2 MB)</p>
+        <div class="hash">SHA-256: 9463DB5387E5E64112B352EDCAF6DB6216F8711A354A58A1A8D59EB0309C0370</div>
+        <a class="btn btn-win" href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge_Setup.exe">
           Download DualAudioBridge_Setup.exe
         </a>
       </article>
 
       <article class="card">
-        <h2>Android Companion App (v2.1.0)</h2>
-        <p class="meta">Android 10+ (API 29+) • Signed Release APK (~2.4 MB)</p>
-        <div class="hash">SHA-256: 278A45E24D5A861072D9B729546641721EAEF8F15B7C1ED069B1170FA798E59A</div>
-        <a class="btn btn-and" href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.2.0/DualAudioBridge-Android.apk">
+        <h2>Android Companion App (v2.3.0)</h2>
+        <p class="meta">Android 10+ (API 29+) • Signed Release APK (~2.45 MB)</p>
+        <div class="hash">SHA-256: 5B78CCBD2396DE87FBA781890AF78355B2D37A28E6F58509CBE051B4BF2791AB</div>
+        <a class="btn btn-and" href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge-Android.apk">
           Download DualAudioBridge-Android.apk
         </a>
       </article>
@@ -275,6 +275,7 @@
       <div class="tab-bar" role="tablist" aria-label="Tutorial topics">
         <button class="tab-btn active" role="tab" aria-selected="true" data-tab="pc-phone" onclick="switchGuideTab('pc-phone', this)">PC + Phone Setup</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="phone-phone" onclick="switchGuideTab('phone-phone', this)">Phone ↔ Phone Mode</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="remote-room" onclick="switchGuideTab('remote-room', this)">Remote (Over Internet)</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="calibration" onclick="switchGuideTab('calibration', this)">Calibration &amp; Audio Modes</button>
         <button class="tab-btn" role="tab" aria-selected="false" data-tab="troubleshooting" onclick="switchGuideTab('troubleshooting', this)">Troubleshooting</button>
       </div>
@@ -334,6 +335,30 @@
         </div>
       </div>
 
+      <div id="panel-remote-room" class="tab-panel" role="tabpanel">
+        <div class="step-item">
+          <div class="step-num">🌐</div>
+          <div>
+            <h4>Remote Room Code (Wi-Fi &amp; 4G/5G Mobile Data)</h4>
+            <p>Switch to <strong>Remote</strong> (Android) or <strong>Remote Room</strong> (Windows Discovery &amp; Pairing) to stream across any distance over Wi-Fi ↔ Wi-Fi, 4G/5G cellular data (Jio, Airtel, Vi, BSNL), or mixed Wi-Fi + cellular without port forwarding.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">🔑</div>
+          <div>
+            <h4>Create or Join a 6-Digit Ephemeral Room Code</h4>
+            <p>The Host generates a 6-digit code (e.g., <strong>482-915</strong>) and shares it; the partner enters the code and taps <strong>Join Room</strong>. Works across PC ↔ Android, Android ↔ Android, and PC ↔ PC with Opus compression (~30–45 MB/hr) and 60–250 ms adaptive jitter tuning.</p>
+          </div>
+        </div>
+        <div class="callout-note" role="note">
+          <div class="step-num">📞</div>
+          <div>
+            <h4>Note on Phone Calls in Remote Mode</h4>
+            <p>Remote Room mixes music, YouTube, podcasts, and games across long distances. As with Phone ↔ Phone mode, cellular and VoIP phone calls remain handled locally on whichever phone receives them so you never miss a call.</p>
+          </div>
+        </div>
+      </div>
+
       <div id="panel-calibration" class="tab-panel" role="tabpanel">
         <div class="step-item">
           <div class="step-num">PC</div>
@@ -384,8 +409,9 @@
     </section>
 
     <section class="features">
-      <h3>What’s in v2.2.0</h3>
+      <h3>What’s in v2.3.0</h3>
       <ul>
+        <li><strong>Remote Internet Streaming ("Room Code"):</strong> Connect PC ↔ Android, Android ↔ Android, or PC ↔ PC across Wi-Fi and 4G/5G cellular networks (Jio, Airtel, Vi, BSNL) with 48 kHz Opus/ADPCM compression and 60–250 ms adaptive remote jitter.</li>
         <li>Automatic Windows default playback device switching to Steam Streaming Speakers on launch/stream start with crash-safe original speaker restore on close or exit.</li>
         <li>Zero-popup Tutorial &amp; Setup Guide menu built cleanly into the Windows Studio Console, Android companion app, and web guide.</li>
         <li>Simultaneous Windows PC + Android audio mixing with independent gain, balance, and mute controls.</li>
@@ -397,7 +423,7 @@
 
     <footer>
       <p>
-        <a href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.2.0">GitHub Releases</a>
+        <a href="https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.3.0">GitHub Releases</a>
         &nbsp;•&nbsp;
         <a href="version.json">version.json</a>
         &nbsp;•&nbsp;
