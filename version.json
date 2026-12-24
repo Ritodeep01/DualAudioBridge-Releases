@@ -1,0 +1,97 @@
+{
+  "name": "Dual Audio Bridge",
+  "version": "2.3.0",
+  "version_code": 230,
+  "tag": "v2.3.0",
+  "released_at": "2026-12-22",
+  "releases_url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/tag/v2.3.0",
+  "windows": {
+    "version": "2.3.0",
+    "file": "DualAudioBridge_Setup.exe",
+    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge_Setup.exe",
+    "size_bytes": 57435152,
+    "sha256": "0520649FAFDE46D0E20FE90B31ADDCD1DEFA0C183D396944E79B743E142F046C",
+    "requirements": "Windows 10 / 11 (x64)",
+    "release_notes": "Clean local-LAN Studio Console with automatic Windows default playback switching, crash-safe speaker restore, zero-popup Tutorial Guide, and smaller installer footprint."
+  },
+  "android": {
+    "version": "2.3.0",
+    "version_code": 230,
+    "file": "DualAudioBridge-Android.apk",
+    "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge-Android.apk",
+    "size_bytes": 2521980,
+    "sha256": "6624617AE708B3DCF32D7F22CB21CBB150349CD7BCE074036E7F438B45E921F6",
+    "requirements": "Android 10+ (API 29+)",
+    "release_notes": "Clean local-LAN Companion APK with Pair with PC, Phone-to-Phone Host/Sender mixing, auto-silenced sender speakers, Origin Island integration, and Tutorial Guide."
+  },
+  "downloads": {
+    "windows_installer": {
+      "version": "2.3.0",
+      "file": "DualAudioBridge_Setup.exe",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge_Setup.exe",
+      "size_bytes": 57435152,
+      "sha256": "0520649FAFDE46D0E20FE90B31ADDCD1DEFA0C183D396944E79B743E142F046C",
+      "requirements": "Windows 10 / 11 (x64)"
+    },
+    "android_apk": {
+      "version": "2.3.0",
+      "file": "DualAudioBridge-Android.apk",
+      "url": "https://github.com/Ritodeep01/DualAudioBridge-Releases/releases/download/v2.3.0/DualAudioBridge-Android.apk",
+      "size_bytes": 2521980,
+      "sha256": "6624617AE708B3DCF32D7F22CB21CBB150349CD7BCE074036E7F438B45E921F6",
+      "requirements": "Android 10+ (API 29+)"
+    }
+  },
+  "highlights": [
+    "Automatic Windows default playback device switching (Steam Streaming Speakers) with crash-safe original speaker restore on close or exit",
+    "Zero-popup Tutorial & Guide menu across Windows desktop, Android companion, and web (including Phone Call audio note)",
+    "Real-time encrypted LAN audio mixing (48 kHz stereo PCM, AES-256-GCM)",
+    "QR pairing with mDNS local discovery and automatic reconnection",
+    "PC Hub, Phone Hub, Full-Duplex, and direct Phone-to-Phone Host/Sender modes",
+    "Auto-mute sender phone speakers with volume save/restore safety",
+    "Selectable 30 ms, 70 ms, 120 ms, and 200 ms adaptive jitter buffer targets"
+  ],
+  "memory_benchmark": {
+    "measured_at": "2026-12-24",
+    "windows_x64": {
+      "method": "Windows Get-Process (WorkingSet64 & PrivateMemorySize64, 3 samples @ 2s)",
+      "background_tray": {
+        "ui_working_set_mb": 101.5,
+        "ui_private_mb": 70.86,
+        "engine_working_set_mb": 12.57,
+        "engine_private_mb": 3.52,
+        "total_working_set_mb": 114.07,
+        "total_private_mb": 74.38
+      },
+      "foreground_visible": {
+        "ui_working_set_mb": 103.1,
+        "ui_private_mb": 71.0,
+        "engine_working_set_mb": 12.57,
+        "engine_private_mb": 3.52,
+        "total_working_set_mb": 115.67,
+        "total_private_mb": 74.52
+      }
+    },
+    "android_17": {
+      "method": "adb shell dumpsys meminfo (1024 KB = 1 MB)",
+      "background_service_proc_state_4": {
+        "total_pss_kb": 52486,
+        "total_pss_mb": 51.26,
+        "total_rss_kb": 178848,
+        "swap_pss_kb": 4537,
+        "java_heap_kb": 9120,
+        "native_heap_kb": 14412,
+        "graphics_kb": 932
+      },
+      "foreground_ui_proc_state_2": {
+        "total_pss_kb": 97436,
+        "total_pss_mb": 95.15,
+        "total_rss_kb": 223056,
+        "swap_pss_kb": 5461,
+        "java_heap_kb": 8412,
+        "native_heap_kb": 13204,
+        "graphics_kb": 44404
+      }
+    }
+  }
+}
